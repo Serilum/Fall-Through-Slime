@@ -1,7 +1,7 @@
 package com.serilum.fallthroughslime;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.fallthroughslime.forge.events.ForgeSlimeEvent;
 import com.serilum.fallthroughslime.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
